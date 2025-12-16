@@ -1,0 +1,48 @@
+/* Карточки с фоновыми изображениями */
+.card{position:relative;height:220px;background-size:cover;background-position:center;border-radius:12px;overflow:hidden;cursor:pointer;transition:filter .3s}
+.card:hover{filter:blur(0px)}
+.card .overlay{position:absolute;inset:0;background:rgba(0,0,0,0.68);color:#fff;opacity:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:16px;transition:opacity .35s ease, filter .45s ease;filter:blur(3px)}
+.card:hover .overlay{opacity:1;filter:blur(0);background:rgba(0,0,0,0.75)}
+.card .overlay a{color:#fff;text-decoration:underline;margin-top:6px}
+:root{--bg:#f9f9fb;--accent:#0b63d8;--muted:#666}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#222}
+.wrap{max-width:1000px;margin:0 auto;padding:20px}
+.site-header{background:#fff;border-bottom:1px solid #e6e6e6}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between}
+.site-header h1{font-size:20px;margin:12px 0}
+nav a{margin-left:12px;text-decoration:none;color:var(--muted)}
+nav a.active, nav a:hover{color:var(--accent)}
+.intro h2{margin-top:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+.card{background:#fff;padding:16px;border-radius:12px;box-shadow:0 6px 14px rgba(13,13,20,.06)}
+.card h3{margin:0 0 8px}
+.card p{margin:0;color:var(--muted)}
+.site-footer{padding:16px 0;text-align:center;color:var(--muted)}
+
+
+/* Контент внутри статических страниц */
+.content{background:#fff;padding:20px;border-radius:12px;box-shadow:0 6px 14px rgba(13,13,20,.06)}
+.hero{display:flex;gap:20px;align-items:center}
+.hero img{max-width:320px;border-radius:10px}
+
+
+@media (max-width:640px){
+.hero{flex-direction:column}
+}
+.gallery-grid figure {
+    overflow: hidden;
+    border-radius: 8px;
+  }
+  
+  .gallery-grid img {
+    transition: transform 0.3s ease;
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+  }
+  
+  .gallery-grid img:hover {
+    transform: scale(1.1); /* Увеличение на 10% при наведении */
+  }
